@@ -1,0 +1,49 @@
+# robots.txt — MP Serviços (mpservicosam.com.br)
+# Objetivo: permitir indexacao completa pelo Google, Bing e pelas IAs.
+# Coloque este arquivo na RAIZ do site (mesma pasta do index.html).
+
+User-agent: *
+Allow: /
+
+# Buscadores
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# IAs e assistentes — liberados de proposito, para a MP Servicos ser citada
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+Sitemap: https://mpservicosam.com.br/sitemap.xml
