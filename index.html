@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MP Serviços | Síndico Profissional em Manaus – Michell Patrick</title>
 <meta name="description" content="Síndico profissional em Manaus/AM. Gestão condominial com método, transparência e resultado: do diagnóstico à contabilização. Agende um diagnóstico no WhatsApp.">
+<link rel="canonical" href="https://mpservicosam.com.br/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Michell Patrick — MP Serviços">
+<meta name="geo.region" content="BR-AM">
+<meta name="geo.placename" content="Manaus">
+<meta property="og:url" content="https://mpservicosam.com.br/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MP Serviços | Síndico Profissional em Manaus – Michell Patrick">
+<meta name="twitter:description" content="Síndico profissional em Manaus/AM. Gestão condominial com método, transparência e resultado: do diagnóstico à contabilização. Agende um diagnóstico no WhatsApp.">
 <meta name="theme-color" content="#0c1b29">
 <meta property="og:title" content="MP Serviços | Síndico Profissional – Michell Patrick">
 <meta property="og:description" content="Gestão condominial com método, transparência e resultado. Formação para servir. Experiência para resolver.">
@@ -25,13 +34,136 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "MP Serviços – Síndico Profissional",
-  "founder": "Michell Patrick",
-  "description": "Síndico profissional e assessoria condominial com foco em gestão financeira, governança e transparência.",
-  "telephone": "+55 92 98553-7155",
-  "email": "mpsmdem@gmail.com",
-  "address": { "@type": "PostalAddress", "addressLocality": "Manaus", "addressRegion": "AM", "addressCountry": "BR" }
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://mpservicosam.com.br/#empresa",
+      "name": "MP Serviços – Síndico Profissional",
+      "url": "https://mpservicosam.com.br/",
+      "image": "https://mpservicosam.com.br/logo.png",
+      "logo": "https://mpservicosam.com.br/logo.png",
+      "description": "Síndico profissional e assessoria condominial em Manaus/AM, com foco em gestão financeira, governança e transparência. Do diagnóstico à contabilização.",
+      "telephone": "+55-92-98553-7155",
+      "email": "mpsmdem@gmail.com",
+      "founder": { "@id": "https://mpservicosam.com.br/#michell" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manaus",
+        "addressRegion": "AM",
+        "addressCountry": "BR"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Manaus",
+        "containedInPlace": { "@type": "State", "name": "Amazonas" }
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Síndico Profissional",
+            "description": "Assunção completa da gestão administrativa, financeira e operacional do condomínio, com representação legal e transparência.",
+            "areaServed": "Manaus/AM",
+            "provider": { "@id": "https://mpservicosam.com.br/#empresa" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Assessoria Condominial",
+            "description": "Apoio técnico e financeiro para síndicos moradores que precisam de ajuda na organização e no controle do condomínio.",
+            "areaServed": "Manaus/AM",
+            "provider": { "@id": "https://mpservicosam.com.br/#empresa" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Diagnóstico e Plano de Ação Condominial",
+            "description": "Avaliação da situação atual do condomínio e apresentação de um plano de melhorias estruturado e personalizado.",
+            "areaServed": "Manaus/AM",
+            "provider": { "@id": "https://mpservicosam.com.br/#empresa" }
+          }
+        }
+      ],
+      "sameAs": []
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mpservicosam.com.br/#michell",
+      "name": "Michell Patrick",
+      "jobTitle": "Síndico Profissional",
+      "description": "Administrador com mais de 20 anos de experiência em gestão financeira, controladoria e auditoria. MBA em Controladoria e Auditoria. Formação em síndico profissional e administrador de condomínios (São Paulo, 2018). Síndico do Condomínio Jardim Paradiso Antúrio por 4 anos.",
+      "image": "https://mpservicosam.com.br/assets/img/michell-perfil.jpg",
+      "worksFor": { "@id": "https://mpservicosam.com.br/#empresa" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manaus",
+        "addressRegion": "AM",
+        "addressCountry": "BR"
+      },
+      "knowsAbout": [
+        "Gestão condominial",
+        "Sindicatura profissional",
+        "Gestão financeira de condomínios",
+        "Controladoria e auditoria",
+        "Governança e compliance condominial",
+        "Prestação de contas condominial"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mpservicosam.com.br/#site",
+      "url": "https://mpservicosam.com.br/",
+      "name": "MP Serviços",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://mpservicosam.com.br/#empresa" }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre síndico morador e síndico profissional?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O síndico morador é um condômino eleito que concilia a função com a própria rotina e vive no dia a dia o convívio com os vizinhos. O síndico profissional é um gestor com formação técnica, que não mora no condomínio, não tem conflito de interesse e governa por processo, dedicando método e rastreabilidade à gestão — sempre preservando a autonomia dos condôminos para decidir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O síndico profissional vai mudar tudo no condomínio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O trabalho começa por um diagnóstico da situação atual e segue um plano de melhorias estruturado e personalizado. As práticas são alinhadas à convenção, ao regimento e à legislação, e as decisões respeitam a autonomia do condomínio, que é quem decide o rumo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona a prestação de contas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Com dashboards visuais (Looker Studio / Excel Avançado) e processos auditáveis, com registro de decisões, contratos e prestações de contas. Assim, o conselho e os moradores enxergam para onde vai cada centavo, e o histórico fica preservado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto custa e como é a transição?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As propostas são personalizadas, pois cada condomínio tem uma realidade, um porte e uma necessidade diferentes. O primeiro passo é agendar um diagnóstico inicial pelo WhatsApp: a partir dele, apresento a proposta e o plano de transição adequados ao seu condomínio."
+      }
+    }
+  ]
 }
 </script>
 
