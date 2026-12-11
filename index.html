@@ -421,12 +421,38 @@ nav a.link:hover::before,nav a.link:hover::after{opacity:1;transform:translateX(
 .shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:50px 22px 20px;background:linear-gradient(transparent,rgba(7,18,28,.88));color:#fff;font-weight:700;font-size:.98rem;display:flex;align-items:center;gap:10px}
 .shot figcaption i{color:var(--cyan)}
 .banner .shot{aspect-ratio:21/9;min-height:240px}
-.ficha-tecnica{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
-.ficha-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;transition:transform .3s,box-shadow .3s}
-.ficha-card:hover{transform:translateY(-4px);box-shadow:0 15px 30px -10px rgba(12,27,41,.15);border-color:rgba(63,123,191,.3)}
-.ficha-card b{display:block;font-size:1.6rem;font-weight:800;color:var(--blue-600);line-height:1.1;margin-bottom:4px}
-.ficha-card small{display:block;font-size:.75rem;font-weight:600;color:var(--muted);line-height:1.3;text-transform:uppercase;letter-spacing:.05em}
-@media(max-width:900px){.ficha-tecnica{grid-template-columns:repeat(2,1fr)}}
+.ficha-tecnica{margin-top:20px}
+.ficha-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:16px}
+.ficha-head h3{font-size:clamp(1.25rem,2.4vw,1.7rem);font-weight:800;letter-spacing:-.02em}
+.ficha-head p{color:var(--muted);font-size:.93rem;max-width:520px}
+.ficha-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.ficha-panel{grid-column:span 6;position:relative;overflow:hidden;border-radius:var(--r);padding:clamp(22px,3vw,32px);background:#fff;border:1px solid var(--line);transition:transform .4s,box-shadow .4s}
+.ficha-panel:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.ficha-panel.dk{background:linear-gradient(145deg,var(--navy-900),var(--navy-700));color:#fff;border-color:transparent}
+.ficha-panel::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-110px;top:-110px;background:radial-gradient(circle,rgba(76,194,240,.28),transparent 68%);pointer-events:none}
+.ficha-top{display:flex;align-items:center;gap:14px;margin-bottom:20px;position:relative;z-index:1}
+.ficha-top .tico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex-shrink:0;background:linear-gradient(135deg,rgba(63,123,191,.14),rgba(76,194,240,.22));color:var(--blue-600)}
+.ficha-panel.dk .tico{background:rgba(76,194,240,.16);color:var(--cyan)}
+.ficha-top small{display:block;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-600)}
+.ficha-panel.dk .ficha-top small{color:var(--cyan)}
+.ficha-top h4{font-size:1.08rem;font-weight:800;line-height:1.25}
+.ficha-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative;z-index:1}
+.ficha-stat{padding:16px 14px;border-radius:16px;background:var(--bg);border:1px solid transparent;min-height:104px}
+.ficha-panel.dk .ficha-stat{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08)}
+.ficha-stat b{display:block;font-size:clamp(1.65rem,3vw,2.35rem);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--blue-600)}
+.ficha-panel.dk .ficha-stat b{color:#fff}
+.ficha-stat span{display:block;margin-top:8px;font-size:.78rem;font-weight:700;line-height:1.35;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.ficha-panel.dk .ficha-stat span{color:#b3c6d6}
+.ficha-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;position:relative;z-index:1}
+.ficha-tags span{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border-radius:99px;background:rgba(63,123,191,.08);color:var(--navy-800);font-size:.8rem;font-weight:700}
+.ficha-panel.dk .ficha-tags span{background:rgba(255,255,255,.08);color:#dcebf5}
+.ficha-tags i{width:15px;height:15px;color:var(--blue-600)}
+.ficha-panel.dk .ficha-tags i{color:var(--cyan)}
+.ficha-note{display:flex;align-items:center;gap:14px;margin-top:16px;padding:18px 22px;border-radius:18px;background:linear-gradient(90deg,rgba(63,123,191,.1),rgba(76,194,240,.14));border:1px solid rgba(63,123,191,.18);font-size:.94rem}
+.ficha-note i{width:24px;height:24px;flex-shrink:0;color:var(--blue-600)}
+.ficha-note b{color:var(--navy-900)}
+@media(max-width:900px){.ficha-head{display:block}.ficha-head p{margin-top:6px}.ficha-panel{grid-column:span 12}}
+@media(max-width:560px){.ficha-stats{grid-template-columns:1fr}.ficha-stat{min-height:0}.ficha-note{align-items:flex-start}}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
 .gallery .shot{aspect-ratio:4/3.2}
 @media(max-width:800px){.gallery{grid-template-columns:1fr}.banner .shot{aspect-ratio:16/10}}
@@ -887,23 +913,90 @@ footer ul{list-style:none;display:grid;gap:11px;font-size:.92rem}footer ul a{tra
       </figure>
     </div>
 
-    <div class="ficha-tecnica reveal">
-      <div class="ficha-card"><b data-count="416">416</b><small>Aptos</small></div>
-      <div class="ficha-card"><b data-count="13">13</b><small>Blocos</small></div>
-      <div class="ficha-card"><b data-count="2">2</b><small>Poços</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Caixa D'água</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Lixeira Coletiva</small></div>
-      <div class="ficha-card"><b data-count="2">2</b><small>Vestiários</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Copa</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Sala Adm</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Portaria</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Sala de Depósito</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Sala de Ferramentas</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Salão de Festa</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Playground</small></div>
-      <div class="ficha-card"><b data-count="2">2</b><small>Piscinas</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Quadras Poliesp.</small></div>
-      <div class="ficha-card"><b data-count="1">1</b><small>Quadra de Areia</small></div>
+    <div class="ficha-tecnica">
+      <div class="ficha-head reveal">
+        <h3>Um condomínio grande, <span class="acc">em todas as frentes</span></h3>
+        <p>A estrutura que esteve sob gestão: muitas unidades, sistemas críticos, áreas comuns e uma operação inteira para coordenar.</p>
+      </div>
+
+      <div class="ficha-grid">
+        <article class="ficha-panel reveal">
+          <div class="ficha-top">
+            <div class="tico"><i data-lucide="building-2"></i></div>
+            <div><small>Porte e cobertura</small><h4>Escala que exige método</h4></div>
+          </div>
+          <div class="ficha-stats">
+            <div class="ficha-stat"><b data-count="416">416</b><span>Apartamentos</span></div>
+            <div class="ficha-stat"><b data-count="13">13</b><span>Blocos</span></div>
+            <div class="ficha-stat"><b data-count="2">2</b><span>Entradas · A e B</span></div>
+          </div>
+          <div class="ficha-tags">
+            <span><i data-lucide="users"></i> Centenas de famílias</span>
+            <span><i data-lucide="route"></i> Grande área de cobertura</span>
+          </div>
+        </article>
+
+        <article class="ficha-panel dk reveal" style="--d:.1s">
+          <div class="ficha-top">
+            <div class="tico"><i data-lucide="shield-check"></i></div>
+            <div><small>Segurança e acesso</small><h4>Proteção em camadas</h4></div>
+          </div>
+          <div class="ficha-stats">
+            <div class="ficha-stat"><b>24h</b><span>Portaria</span></div>
+            <div class="ficha-stat"><b data-count="3">3</b><span>Cancelas</span></div>
+            <div class="ficha-stat"><b data-count="100" data-suf="%">100%</b><span>Blocos com CFTV</span></div>
+          </div>
+          <div class="ficha-tags">
+            <span><i data-lucide="cctv"></i> CFTV completo</span>
+            <span><i data-lucide="zap"></i> Cerca elétrica</span>
+            <span><i data-lucide="scan-face"></i> Controle de acesso</span>
+          </div>
+        </article>
+
+        <article class="ficha-panel dk reveal">
+          <div class="ficha-top">
+            <div class="tico"><i data-lucide="wrench"></i></div>
+            <div><small>Infraestrutura crítica</small><h4>Sistemas que não podem parar</h4></div>
+          </div>
+          <div class="ficha-stats">
+            <div class="ficha-stat"><b data-count="2">2</b><span>Poços</span></div>
+            <div class="ficha-stat"><b data-count="1">1</b><span>Caixa d'água</span></div>
+            <div class="ficha-stat"><b data-count="1">1</b><span>ETE</span></div>
+          </div>
+          <div class="ficha-tags">
+            <span><i data-lucide="trash-2"></i> Lixeira coletiva</span>
+            <span><i data-lucide="briefcase-business"></i> Complexo administrativo</span>
+            <span><i data-lucide="shirt"></i> 2 vestiários</span>
+            <span><i data-lucide="coffee"></i> Copa</span>
+            <span><i data-lucide="archive"></i> Depósito</span>
+            <span><i data-lucide="hammer"></i> Sala de ferramentas</span>
+          </div>
+        </article>
+
+        <article class="ficha-panel reveal" style="--d:.1s">
+          <div class="ficha-top">
+            <div class="tico"><i data-lucide="sparkles"></i></div>
+            <div><small>Lazer e convivência</small><h4>Áreas comuns completas</h4></div>
+          </div>
+          <div class="ficha-stats">
+            <div class="ficha-stat"><b data-count="2">2</b><span>Piscinas · adulta e infantil</span></div>
+            <div class="ficha-stat"><b data-count="2">2</b><span>Quadras · poliesportiva e areia</span></div>
+            <div class="ficha-stat"><b data-count="2">2</b><span>Churrasqueiras</span></div>
+          </div>
+          <div class="ficha-tags">
+            <span><i data-lucide="party-popper"></i> Salão de festas</span>
+            <span><i data-lucide="blocks"></i> Playground</span>
+            <span><i data-lucide="dumbbell"></i> Academia</span>
+            <span><i data-lucide="bike"></i> Bicicletário</span>
+            <span><i data-lucide="leaf"></i> 2 espaços zen</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="ficha-note reveal">
+        <i data-lucide="network"></i>
+        <span><b>Operação 100% terceirizada:</b> portaria, conservação, limpeza e demais serviços coordenados por contratos e fornecedores — sem funcionários próprios. Gestão de gente, contratos, custos e qualidade em uma única rotina.</span>
+      </div>
     </div>
 
     <div class="gallery">
