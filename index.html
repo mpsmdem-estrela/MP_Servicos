@@ -317,6 +317,13 @@ nav a.link:hover::before,nav a.link:hover::after{opacity:1;transform:translateX(
 .quote blockquote em{font-style:normal;color:var(--blue-600)}
 .quote .tag{font-size:clamp(1.1rem,2vw,1.5rem);font-weight:800}
 .quote .who{margin-top:10px;font-size:.82rem;color:var(--muted);font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.quote-flex{display:flex;align-items:center;gap:clamp(28px,4vw,48px);max-width:1020px;margin:0 auto;text-align:left}
+.quote-photo{flex:0 0 auto;width:168px;height:168px;border-radius:50%;padding:4px;background:linear-gradient(140deg,var(--cyan),var(--blue-600) 55%,var(--navy-700));box-shadow:0 18px 38px -14px rgba(12,27,41,.35)}
+.quote-photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 18%;filter:saturate(.55) contrast(1.03);border:3px solid #fff}
+.quote-text{min-width:0}
+.quote-text .qmark{margin:0 0 16px}
+.quote-text blockquote{margin:0 0 22px}
+@media(max-width:720px){.quote-flex{flex-direction:column;text-align:center;gap:24px}.quote-photo{width:124px;height:124px}.quote-text .qmark{margin:0 auto 14px}.quote-text blockquote{margin:0 auto 20px}}
 .waves{position:absolute;left:0;bottom:0;width:200%;height:90px;opacity:.5;animation:wave 18s linear infinite}
 .waves.w2{opacity:.3;animation-duration:26s;animation-direction:reverse;bottom:-8px}
 @keyframes wave{to{transform:translateX(-50%)}}
@@ -774,10 +781,17 @@ footer ul{list-style:none;display:grid;gap:11px;font-size:.92rem}footer ul a{tra
 <!-- ================= CITAÇÃO ================= -->
 <section class="quote">
   <div class="container">
-    <i data-lucide="quote" class="qmark reveal"></i>
-    <blockquote class="reveal" style="--d:.1s">"Condomínio é como um rio: não importa o tamanho, <em>deve fluir tranquilamente.</em> Meu trabalho é garantir que isso aconteça por meio de uma gestão eficiente. Gerenciando recursos e processos para promover qualidade de vida aos condôminos."</blockquote>
-    <div class="tag reveal acc" style="--d:.2s">Transformando propósitos em resultados.</div>
-    <div class="who reveal" style="--d:.28s">Michell Patrick · Síndico Profissional</div>
+    <div class="quote-flex">
+      <figure class="quote-photo reveal left">
+        <img src="assets/img/michell-perfil.jpg" alt="Michell Patrick, síndico profissional em Manaus" width="168" height="168" loading="lazy">
+      </figure>
+      <div class="quote-text">
+        <i data-lucide="quote" class="qmark reveal"></i>
+        <blockquote class="reveal" style="--d:.1s">"Condomínio é como um rio: não importa o tamanho, <em>deve fluir tranquilamente.</em> Meu trabalho é garantir que isso aconteça por meio de uma gestão eficiente. Gerenciando recursos e processos para promover qualidade de vida aos condôminos."</blockquote>
+        <div class="tag reveal acc" style="--d:.2s">Transformando propósitos em resultados.</div>
+        <div class="who reveal" style="--d:.28s">Michell Patrick · Síndico Profissional</div>
+      </div>
+    </div>
   </div>
   <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45 C 120 10, 240 80, 360 45 S 600 10, 720 45 S 960 80, 1080 45 S 1320 10, 1440 45 V90 H0Z" fill="#cfe6f7"/></svg>
   <svg class="waves w2" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55 C 150 90, 260 20, 400 55 S 640 90, 720 55 S 980 20, 1100 55 S 1340 90, 1440 55 V90 H0Z" fill="#4cc2f0"/></svg>
