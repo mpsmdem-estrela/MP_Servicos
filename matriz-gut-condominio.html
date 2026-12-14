@@ -196,11 +196,13 @@ footer b{color:#fff}footer a{color:var(--cyan)}
   <!-- ============================================================
        CONFIGURAÇÃO DO FORMULÁRIO E DO DOWNLOAD — CONECTADO
        Google Forms real de Michell (conferido em 14/12/2026):
-       "Em 15 segundos a ferramenta será sua!" — 4 campos.
+       6 campos — 4 visíveis (nome, condomínio, WhatsApp, dor)
+       + 2 técnicos enviados pela página (Template e
+       Consentimento, opcionais no formulário).
        FORM_ACTION_URL: endpoint formResponse do formulário.
        DOWNLOAD_URL: download direto da planilha no Google Drive.
-       A caixinha de consentimento é validação na página; o
-       formulário enxuto não tem campo para registrá-la.
+       A caixinha de consentimento é obrigatória na página e o
+       texto do aceite é registrado na planilha de respostas.
        ============================================================ -->
   <form id="lead-form" aria-describedby="form-note" novalidate>
     <h3>Receber a Matriz GUT</h3>
@@ -254,7 +256,9 @@ const FORM_FIELDS = {
   nome: "entry.1987978856",
   condominio: "entry.405697552",
   whatsapp: "entry.1513239525",
-  dor: "entry.920966395"
+  dor: "entry.920966395",
+  template: "entry.226049608",
+  consentimento: "entry.1368360585"
 };
 /* ============================================================ */
 
@@ -302,7 +306,9 @@ document.getElementById('lead-form').addEventListener('submit',async function(e)
     nome:document.getElementById('nome').value.trim(),
     condominio:document.getElementById('condominio').value.trim(),
     whatsapp:whatsapp.value.trim(),
-    dor:document.getElementById('dor').value
+    dor:document.getElementById('dor').value,
+    template:'Matriz GUT para condomínio',
+    consentimento:'Aceito receber contato da MP Serviços sobre este material e sobre gestão condominial.'
   };
   const btn=document.getElementById('submit-btn');
   btn.disabled=true;
