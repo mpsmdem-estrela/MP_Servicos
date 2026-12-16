@@ -67,10 +67,10 @@ body{font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:#
 a{color:inherit;text-decoration:none}
 header{background:rgba(7,18,28,.96);color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.brand b{font-size:1.05rem}.brand small{display:block;color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}.brand img{width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 0 14px rgba(76,194,240,.45))}.brand b{display:block;font-size:1.02rem;line-height:1.1}.brand small{display:block;color:var(--cyan);font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
 header nav{display:flex;gap:22px;font-size:.86rem;font-weight:600;color:#c9d8e5}
 header nav a:hover{color:#fff}
-.hero{background:radial-gradient(700px 420px at 85% 0%,rgba(76,194,240,.25),transparent 60%),linear-gradient(160deg,var(--navy-950),var(--navy-700));color:#fff;padding:72px 0 84px}
+.hero{background:radial-gradient(700px 420px at 85% 0%,rgba(76,194,240,.25),transparent 60%),linear-gradient(160deg,var(--navy-950),var(--navy-700));color:#fff;padding:64px 0 76px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}.fan{position:relative;min-height:340px}.fan a{position:absolute;width:72%;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 30px 60px -20px rgba(0,0,0,.55);transition:transform .25s ease}.fan a:hover{transform:translateY(-6px) rotate(0deg)!important;z-index:5}.fan img{width:100%;height:auto;display:block}.fan .f1{top:0;left:0;transform:rotate(-4deg);z-index:1}.fan .f2{top:64px;right:0;transform:rotate(3deg);z-index:2}.fan .f3{bottom:0;left:14%;transform:rotate(-1.5deg);z-index:3}.fan figcaption{position:absolute;bottom:-34px;left:0;color:#8fb3cc;font-size:.78rem;font-weight:600;letter-spacing:.04em}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);margin-bottom:18px}
 .eyebrow::before{content:"";width:28px;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
 h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;max-width:800px}
@@ -79,7 +79,7 @@ h1 .acc{background:linear-gradient(100deg,#a5e1fb,var(--cyan));-webkit-backgroun
 .lead strong{color:#fff}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .chip{font-size:.8rem;font-weight:600;color:#dbeaf6;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13)}
-section{padding:72px 0}
+section{padding:64px 0}
 .light{background:var(--bg)}
 h2{font-size:clamp(1.55rem,3vw,2.2rem);line-height:1.2;max-width:740px}
 .sub{color:var(--muted);max-width:740px;margin-top:14px}
@@ -137,32 +137,40 @@ details p{color:var(--muted);margin-top:10px}
 .cta h2{margin:0 auto}.cta .sub{color:#b6c8d8;margin:16px auto 28px}
 footer{background:var(--navy-950);color:#a9c6dc;padding:36px 0;font-size:.9rem}
 footer b{color:#fff}footer a{color:var(--cyan)}
-@media(max-width:860px){.grid3,.grid2,.split{grid-template-columns:1fr}header nav{display:none}section{padding:54px 0}.hero{padding:54px 0 64px}}
+@media(max-width:860px){.grid3,.grid2,.split,.hero-grid{grid-template-columns:1fr}header nav{display:none}section{padding:48px 0}.hero{padding:48px 0 56px}.fan{min-height:300px;margin-top:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="https://mpservicosam.com.br/"><b>MP Serviços</b><small>Síndico Profissional · Manaus/AM</small></a><nav><a href="https://mpservicosam.com.br/">Início</a><a href="templates.html">Templates gratuitos</a><a href="https://mpservicosam.com.br/#conhecimento">Artigos</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="https://mpservicosam.com.br/" aria-label="MP Serviços – início"><img src="logo.png" alt="Logo MP Serviços"><span><b>MP Serviços</b><small>Síndico Profissional · Manaus/AM</small></span></a><nav><a href="https://mpservicosam.com.br/">Início</a><a href="templates.html">Templates gratuitos</a><a href="https://mpservicosam.com.br/#conhecimento">Artigos</a></nav></div></header>
 
 <main>
-<section class="hero"><div class="wrap">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
   <span class="eyebrow">Templates gratuitos · Ferramentas de gestão</span>
   <h1>Ferramentas de qualidade, <span class="acc">aplicadas ao seu condomínio</span></h1>
-  <p class="lead">Sou Michell Patrick, síndico profissional e especialista em qualidade. Aqui compartilho <strong>gratuitamente</strong> as ferramentas que elaboro e uso na gestão — para síndicos moradores, conselheiros e administradoras decidirem com critério técnico e respaldo documental.</p>
-  <div class="chips"><span class="chip">Sem custo</span><span class="chip">Pronto para usar</span><span class="chip">Feito para síndicos e conselhos</span></div>
+  <p class="lead">Sou Michell Patrick, síndico profissional e especialista em qualidade. Compartilho <strong>gratuitamente</strong> as ferramentas que elaboro e uso na gestão, para decidir com critério técnico e respaldo documental.</p>
+  <div class="chips"><span class="chip">Sem custo</span><span class="chip">Pronto para usar</span><span class="chip">Para síndicos e conselhos</span></div>
+  </div>
+  <figure class="fan" aria-label="As três ferramentas disponíveis">
+    <a class="f1" href="matriz-gut-condominio.html"><img src="assets/img/matriz-gut.png" alt="Matriz GUT para condomínio" loading="eager"></a>
+    <a class="f2" href="plano-5w2h-condominio.html"><img src="assets/img/plano-5w2h.png" alt="Plano de Ação 5W2H para condomínio" loading="eager"></a>
+    <a class="f3" href="matriz-raci-condominio.html"><img src="assets/img/matriz-raci.png" alt="Matriz RACI para condomínio" loading="eager"></a>
+    <figcaption>Priorizar · Planejar · Responsabilizar — clique para abrir</figcaption>
+  </figure>
 </div></section>
 
 <section><div class="wrap">
   <span class="eyebrow">Catálogo</span>
   <h2>Baixe e use no seu condomínio</h2>
-  <p class="sub">Cada ferramenta vem com explicação prática e exemplo condominial. Preencha o formulário rápido e o download é liberado na hora.</p>
+  <p class="sub">Explicação prática, exemplo condominial e download liberado após formulário rápido.</p>
   <div class="grid2">
     <article class="card tpl">
       <img src="assets/img/matriz-gut.png" alt="Planilha da Matriz de Priorização GUT com painel de impacto dos cinco itens críticos" loading="lazy">
       <div class="body">
         <span class="tag">Priorização · Planilha</span>
         <h3>Matriz GUT para condomínio</h3>
-        <p>Ordene os problemas do condomínio por gravidade, urgência e tendência e descubra o que resolver primeiro — com ranking automático e painel dos cinco itens críticos para discutir com o conselho.</p>
+        <p>O que resolver primeiro? Ranking automático por gravidade, urgência e tendência, com painel dos cinco itens críticos.</p>
         <a class="btn" href="matriz-gut-condominio.html">Ver a ferramenta e baixar</a>
       </div>
     </article>
@@ -171,7 +179,7 @@ footer b{color:#fff}footer a{color:var(--cyan)}
       <div class="body">
         <span class="tag">Governança · Planilha</span>
         <h3>Matriz RACI para condomínio</h3>
-        <p>Defina quem decide, quem executa, quem é consultado e quem só é informado em cada rotina — com 20 rotinas pré-mapeadas e alertas automáticos de dois aprovadores ou rotina sem responsável.</p>
+        <p>Quem decide, executa, é consultado e é informado — 20 rotinas pré-mapeadas e alertas de responsabilidade.</p>
         <a class="btn" href="matriz-raci-condominio.html">Ver a ferramenta e baixar</a>
       </div>
     </article>
@@ -180,14 +188,14 @@ footer b{color:#fff}footer a{color:var(--cyan)}
       <div class="body">
         <span class="tag">Plano de ação · Planilha</span>
         <h3>Plano de Ação 5W2H para condomínio</h3>
-        <p>Transforme a prioridade em ação com dono, prazo, custo, verba de origem, aprovação e evidência de conclusão — com exemplo preenchido e alertas automáticos de prazo vencido ou ação sem dono.</p>
+        <p>Prioridade virando ação: dono, prazo, custo, verba, aprovação e evidência de conclusão, com alertas automáticos.</p>
         <a class="btn" href="plano-5w2h-condominio.html">Ver a ferramenta e baixar</a>
       </div>
     </article>
     <article class="card soon">
       <span class="tag" style="font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-600)">Em breve</span>
       <h3>Novas ferramentas a caminho</h3>
-      <p>Estou preparando outros templates de qualidade aplicados à rotina condominial — planejamento, acompanhamento e prestação de contas. Volte em breve ou peça pelo WhatsApp a ferramenta que o seu condomínio mais precisa.</p>
+      <p>Novos templates de planejamento, acompanhamento e prestação de contas estão a caminho. Sugira o que o seu condomínio mais precisa.</p>
       <a class="btn btn-wa" href="https://wa.me/5592985537155?text=Ol%C3%A1%2C%20Michell!%20Vi%20a%20p%C3%A1gina%20de%20templates%20e%20queria%20sugerir%20uma%20ferramenta%20para%20o%20meu%20condom%C3%ADnio." target="_blank" rel="noopener">Sugerir uma ferramenta no WhatsApp</a>
     </article>
   </div>
@@ -195,7 +203,7 @@ footer b{color:#fff}footer a{color:var(--cyan)}
 
 <section class="cta"><div class="wrap">
   <h2>Quer ajuda para aplicar no seu condomínio?</h2>
-  <p class="sub">Ferramenta boa é ferramenta usada com método. Agende um diagnóstico inicial e veja como priorizar, planejar e prestar contas com transparência.</p>
+  <p class="sub">Ferramenta boa é ferramenta usada com método. Comece por um diagnóstico inicial do seu condomínio.</p>
   <a class="btn btn-wa" href="https://wa.me/5592985537155?text=Ol%C3%A1%2C%20Michell!%20Vim%20pela%20p%C3%A1gina%20de%20templates%20e%20gostaria%20de%20agendar%20um%20diagn%C3%B3stico%20para%20o%20meu%20condom%C3%ADnio." target="_blank" rel="noopener">Agendar diagnóstico no WhatsApp</a>
 </div></section>
 </main>
